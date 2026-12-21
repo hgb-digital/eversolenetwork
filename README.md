@@ -33,7 +33,7 @@ Eversole Network was built for Godot, the primary game engine his students used 
 * **Seamless Updates:** Allows central client updates across the network without requiring students to recompile or re-export their games.
 
 #### Client Interface & User Experience
-* **In-Game Overlay:** Pressing `SHIFT + TAB` opens the interactive ENET interface where players can log in (или choose to continue as a guest).
+* **In-Game Overlay:** Pressing `SHIFT + TAB` opens the interactive ENET interface where players can log in (or choose to continue as a guest).
 * **Score & Leaderboard Access:** Displays game-specific high scores to all players, alongside personal score histories for logged-in users.
 * **Progress & Rewards:** Displays player XP (gained through playtime) and coin balances in the UI.
 
