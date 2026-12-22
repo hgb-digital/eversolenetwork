@@ -75,7 +75,7 @@ When users sign up, the password entered into the database is hashed using Blowf
 In some cases, a user may earn a high score without being logged in. In this case, the client stores the score and will post it if the user decides to log in. The same is true for earning scores while offline: the scores are saved and will automatically post when reconnected to the server (assuming the user doesn't close the game).
 
 ### Client Loading in Godot (v1)
-Each game puts a client loader scene into their project and makes it a singleton—a scene that is always loaded no matter what part of the game you're in, acting like a globally accessible class. On running the game, the loader contacts `eversole.network` and attempts to download `current.pck` using the HTTP Request node in Godot. If successful, the game unloads the `.pck` file (which contains the most recent client program) and runs it. There are 2 main benefits to using this system: 
+Each game puts a client loader scene into their project and makes it a singleton, a scene that is always loaded no matter what part of the game you're in, acting like a globally accessible class. On running the game, the loader contacts `eversole.network` and attempts to download `current.pck` using the HTTP Request node in Godot. If successful, the game unloads the `.pck` file (which contains the most recent client program) and runs it. There are 2 main benefits to using this system: 
 1. You don't need to recompile each game when you make an update to the client software.
 2. This helps prevent users from being able to decompile a game and post their own fake scores (see **Score Authenticity Measures**).
 
