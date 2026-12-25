@@ -1,7 +1,7 @@
 <img width="1120" height="305" alt="enet" src="https://github.com/user-attachments/assets/bd5f5e18-a81f-41d2-8ba1-630bd46baf19" />
 
 **Hudson Brackeen**  
-*Uploaded for the MIT Maker Portfolio*
+*Uploaded for the Undergraduate Admission Portfolios*
 
 > **For reviewers:** This is an extensive document that outlines the majority of the systems housed in this project. I understand your time is limited, so I would recommend reviewing the bullet points under **"Client Side"** and **"Server Side"**, only reading elsewhere if you'd like to know more information.
 
